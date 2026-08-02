@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entrar no Telegram</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:Arial,sans-serif;background:radial-gradient(circle at top,#4b1fa8,#0b0913 60%);min-height:100vh;display:flex;align-items:center;justify-content:center;color:#fff}
+.card{width:min(92%,500px);text-align:center;padding:50px;border:1px solid #6b46ff55;border-radius:24px;background:#171124cc;backdrop-filter:blur(12px);box-shadow:0 0 50px #7b3cff44}
+.badge{display:inline-block;padding:8px 16px;border:1px solid #7b3cff66;border-radius:999px;color:#d9c9ff;font-size:12px;letter-spacing:3px}
+h1{font-size:64px;margin:20px 0;background:linear-gradient(#fff,#b98cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+p{color:#cbbde7;margin-bottom:35px}
+#go{display:flex;justify-content:space-between;align-items:center;text-decoration:none;background:linear-gradient(90deg,#7b3cff,#a13dff);padding:22px 24px;border-radius:18px;color:#fff;font-size:22px;font-weight:bold;box-shadow:0 15px 35px #7b3cff55}
+small{display:block;margin-top:30px;color:#8d83a8}
+</style></head><body><div class="card"><div class="badge">TELEGRAM</div><h1>Entrar</h1><p>Acesse nosso grupo exclusivo no Telegram.</p>
+<a id="go" href="https://ruter13412.github.io/fff/entrar"><span>📲 Entrar no Telegram</span><span>→</span></a>
+<small>Bem-vindo! Toque no botão acima para continuar.</small></div>
+<script>
+(function(){
+var go=document.getElementById("go"),scheme=null,app="https://ruter13412.github.io/fff/entrar",web="https://ruter13412.github.io/fff/entrar";
+var h=location.hash;if(h&&!scheme&&app.slice(0,7)!=="intent:"){go.href=app+h}
+go.addEventListener("click",function(){
+go.textContent="Abrindo…";if(!scheme)return;
+var start=Date.now(),opened=false;
+function mark(){opened=true}function onHide(){if(document.hidden)opened=true}
+document.addEventListener("visibilitychange",onHide);addEventListener("pagehide",mark);addEventListener("blur",mark);
+setTimeout(function(){document.removeEventListener("visibilitychange",onHide);removeEventListener("pagehide",mark);removeEventListener("blur",mark);if(!opened&&!document.hidden&&Date.now()-start<3000){location.href=web+(location.hash||"")}},2500);
+});
+})();
+</script></body></html>
